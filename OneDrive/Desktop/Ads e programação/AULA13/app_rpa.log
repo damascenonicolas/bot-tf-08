@@ -1,0 +1,26 @@
+2026-11-30 21:33:14,559 | INFO | MainThread | Execucao do Lab 13 finalizada.
+2026-11-30 21:34:01,602 | INFO | MainThread | Execucao do Lab 13 finalizada.
+2026-11-30 21:34:44,063 | INFO | Produtor-1 | Produtor enfileirou 10 alunos de C:\Users\nicks\OneDrive\Desktop\Ads e programação\AULA07\notas_alunos.csv.
+2026-11-30 21:34:44,063 | INFO | Consumidor-2 | Processado Carla Dias | B1: 5.60 | B2: 7.90 | Final: 6.75 (APROVADO)
+2026-11-30 21:34:44,063 | INFO | Consumidor-1 | Processado Bruno Souza | B1: 1.20 | B2: 4.40 | Final: 2.80 (REPROVADO)
+2026-11-30 21:34:44,063 | INFO | Consumidor-3 | Processado Ana Silva | B1: 8.20 | B2: 8.80 | Final: 8.50 (APROVADO)
+2026-11-30 21:34:44,115 | INFO | Consumidor-2 | Portal atualizado | Aluno: Carla Dias | Media Final: 6.75 | Situacao: APROVADO
+2026-11-30 21:34:44,116 | INFO | Consumidor-1 | Portal atualizado | Aluno: Bruno Souza | Media Final: 2.80 | Situacao: REPROVADO
+2026-11-30 21:34:44,116 | INFO | Consumidor-3 | Portal atualizado | Aluno: Ana Silva | Media Final: 8.50 | Situacao: APROVADO
+2026-11-30 21:34:44,116 | INFO | Consumidor-2 | Processado Diego Lima | B1: 9.90 | B2: 8.60 | Final: 9.25 (APROVADO)
+2026-11-30 21:34:44,116 | INFO | Consumidor-3 | Processado Fabio Melo | B1: 4.60 | B2: 6.60 | Final: 5.60 (REPROVADO)
+2026-11-30 21:34:44,116 | INFO | Consumidor-1 | Processado Elena Rocha | B1: 0.00 | B2: 5.80 | Final: 2.90 (REPROVADO)
+2026-11-30 21:34:44,178 | INFO | Consumidor-2 | Portal atualizado | Aluno: Diego Lima | Media Final: 9.25 | Situacao: APROVADO
+2026-11-30 21:34:44,178 | INFO | Consumidor-1 | Portal atualizado | Aluno: Elena Rocha | Media Final: 2.90 | Situacao: REPROVADO
+2026-11-30 21:34:44,179 | INFO | Consumidor-2 | Processado Gabi Reis | B1: 8.90 | B2: 1.60 | Final: 5.25 (REPROVADO)
+2026-11-30 21:34:44,179 | INFO | Consumidor-1 | Processado Hugo Costa | B1: 6.00 | B2: 6.00 | Final: 6.00 (APROVADO)
+2026-11-30 21:34:44,179 | WARNING | Consumidor-3 | Falha temporaria de rede ao enviar Fabio Melo para o portal.
+2026-11-30 21:34:44,241 | INFO | Consumidor-1 | Portal atualizado | Aluno: Hugo Costa | Media Final: 6.00 | Situacao: APROVADO
+2026-11-30 21:34:44,241 | INFO | Consumidor-2 | Portal atualizado | Aluno: Gabi Reis | Media Final: 5.25 | Situacao: REPROVADO
+2026-11-30 21:34:44,242 | INFO | Consumidor-1 | Processado Iris Alves | B1: 7.60 | B2: 1.40 | Final: 4.50 (REPROVADO)
+2026-11-30 21:34:44,242 | INFO | Consumidor-2 | Processado Joao Pires | B1: 4.80 | B2: 5.40 | Final: 5.10 (REPROVADO)
+2026-11-30 21:34:44,305 | WARNING | Consumidor-1 | Falha temporaria de rede ao enviar Iris Alves para o portal.
+2026-11-30 21:34:44,305 | INFO | Consumidor-2 | Portal atualizado | Aluno: Joao Pires | Media Final: 5.10 | Situacao: REPROVADO
+2026-11-30 21:34:44,556 | INFO | Consumidor-3 | Portal atualizado | Aluno: Fabio Melo | Media Final: 5.60 | Situacao: REPROVADO
+2026-11-30 21:34:44,678 | INFO | Consumidor-1 | Portal atualizado | Aluno: Iris Alves | Media Final: 4.50 | Situacao: REPROVADO
+2026-11-30 21:34:44,679 | INFO | MainThread | Execucao do Lab 13 finalizada.
